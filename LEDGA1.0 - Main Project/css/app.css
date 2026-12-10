@@ -1,0 +1,77 @@
+@import url("style.css");
+
+.app-body { min-height: 100vh; background: var(--color-gray-100); }
+.app-header { position: sticky; z-index: 5; top: 0; border-bottom: 1px solid var(--color-gray-300); background: var(--color-white); }
+.app-header-inner { display: flex; min-height: 68px; align-items: center; justify-content: space-between; gap: 18px; }
+.app-brand { display: inline-flex; align-items: center; gap: 9px; color: var(--color-primary-900); font-size: 15px; font-weight: 800; letter-spacing: .08em; }
+.app-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 7px 16px; }
+.app-nav a { color: var(--color-gray-600); font-size: 13px; font-weight: 650; }
+.app-nav a[aria-current="page"], .app-nav a:hover { color: var(--color-primary-700); }
+.app-main { width: min(1120px, calc(100% - 40px)); margin: 0 auto; padding: 42px 0 70px; }
+.app-page-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 18px; margin-bottom: 26px; }
+.app-page-heading h1 { margin-bottom: 8px; font-size: 34px; }
+.app-page-heading p { margin-bottom: 0; color: var(--color-gray-600); }
+.app-layout { display: grid; gap: 18px; }
+.app-layout-spaced { margin-top: 18px; }
+.app-panel { padding: 22px; border: 1px solid var(--color-gray-300); border-radius: var(--radius); background: var(--color-white); box-shadow: 0 6px 22px rgba(7,29,66,.04); }
+.app-panel h2 { margin-bottom: 18px; font-size: 20px; }
+.data-list { display: grid; gap: 10px; }
+.record-card { display: grid; gap: 14px; padding: 16px; border: 1px solid var(--color-gray-300); border-radius: 6px; background: var(--color-white); }
+.record-main { display: flex; align-items: start; justify-content: space-between; gap: 12px; }
+.record-main h3 { margin: 0 0 4px; font-size: 16px; }
+.record-main p { margin: 0; color: var(--color-gray-600); font-size: 12px; }
+.record-values { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.record-values span { display: block; color: var(--color-gray-600); font-size: 11px; }
+.record-values strong { display: block; overflow-wrap: anywhere; color: var(--color-primary-900); font-size: 14px; }
+.record-actions { display: flex; gap: 8px; }
+.button-quiet, .button-danger { min-height: 36px; padding: 7px 12px; border: 1px solid var(--color-gray-300); border-radius: 4px; color: var(--color-primary-700); background: var(--color-white); cursor: pointer; font-size: 12px; font-weight: 700; }
+.button-quiet:hover { background: var(--color-soft-accent); }
+.button-danger { color: var(--color-danger); }
+.button-danger:hover { background: color-mix(in srgb, var(--color-danger) 8%, var(--color-white)); }
+.app-form { display: grid; gap: 13px; }
+.form-grid { display: grid; gap: 12px; }
+.app-form label { display: grid; gap: 5px; color: var(--color-primary-900); font-size: 12px; font-weight: 700; }
+.app-form input, .app-form select { width: 100%; min-height: 44px; padding: 9px 11px; border: 1px solid var(--color-gray-300); border-radius: 4px; color: var(--color-gray-900); background: var(--color-white); font: inherit; font-size: 14px; }
+.app-form input:focus, .app-form select:focus { border-color: var(--color-primary-500); outline: 2px solid var(--color-primary-500); outline-offset: 1px; }
+.form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+.form-error, .state-error { color: var(--color-danger); font-size: 12px; }
+.state-message { padding: 17px; border-radius: 5px; color: var(--color-gray-600); background: var(--color-gray-100); font-size: 13px; }
+.state-loading { display: flex; align-items: center; gap: 10px; }
+.loading-spinner { width: 16px; height: 16px; border: 2px solid var(--color-gray-300); border-top-color: var(--color-primary-700); border-radius: 50%; animation: app-spin .8s linear infinite; }
+@keyframes app-spin { to { transform: rotate(360deg); } }
+.summary-grid-app { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.summary-tile { padding: 15px; border: 1px solid var(--color-gray-300); border-radius: 5px; background: var(--color-white); }
+.summary-tile span { display: block; color: var(--color-gray-600); font-size: 11px; }
+.summary-tile strong { display: block; margin-top: 5px; color: var(--color-primary-900); font-size: 19px; }
+.auth-shell { width: min(460px, calc(100% - 36px)); margin: 7vh auto; }
+.auth-shell { width: min(620px, calc(100% - 36px)); }
+.auth-panel { padding: 32px; border: 1px solid var(--color-gray-300); border-radius: var(--radius); background: var(--color-white); box-shadow: var(--shadow-soft); }
+.auth-panel h1 { margin: 24px 0 8px; font-size: 30px; }
+.auth-panel > p { color: var(--color-gray-600); font-size: 14px; }
+.auth-panel .button { width: 100%; }
+.app-footer { padding: 18px 0; color: var(--color-gray-600); font-size: 11px; }
+.login-entry-options { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0; padding: 0; border: 0; }
+.login-entry-options legend { grid-column: 1 / -1; margin-bottom: 4px; color: var(--color-primary-900); font-size: 12px; font-weight: 800; }
+.login-entry-options label { display: grid !important; grid-template-columns: 18px 1fr; align-items: center; padding: 10px; border: 1px solid var(--color-gray-300); border-radius: 10px; cursor: pointer; }
+.login-entry-options input { width: 16px; min-height: 16px; margin: 0; }
+.login-entry-options span { display: grid; }
+.login-entry-options small { color: var(--color-gray-600); font-weight: 500; }
+.password-field { position: relative; display: block; }
+.password-field input { padding-right: 66px; }
+.password-field button { position: absolute; top: 50%; right: 8px; border: 0; color: var(--color-primary-700); background: transparent; font-size: 12px; font-weight: 800; transform: translateY(-50%); cursor: pointer; }
+@media (min-width: 768px) {
+  .app-main { padding-top: 56px; }
+  .app-layout { grid-template-columns: minmax(0, 1.35fr) minmax(300px, .65fr); align-items: start; }
+  .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .record-card { grid-template-columns: 1fr auto; align-items: center; }
+  .record-values { min-width: 340px; }
+  .summary-grid-app { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .app-header-inner { align-items: flex-start; flex-direction: column; padding: 13px 0; }
+  .app-nav { gap: 8px 13px; }
+  .app-page-heading h1 { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) { .loading-spinner { animation: none; } }
+
+.logo-img { display: block; width: auto; height: 44px; }

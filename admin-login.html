@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin sign in | LEDGA</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="ad-login">
+  <main class="login-card">
+    <img src="assets/ledga-logo.png" alt="LEDGA Financial Technologies" style="height:64px">
+    <h1>Admin Portal</h1>
+    <p class="note"><b>FRONTEND-ONLY SIGN-IN.</b> No real authentication exists yet. Anyone can enter, so this does not protect any data. A backend must authenticate admins and enforce roles.</p>
+    <form id="f" novalidate>
+      <label>Email<input type="email" name="email" required autocomplete="username"></label>
+      <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+      <label>Role (frontend preview)<select name="role"></select></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit">Sign in</button>
+    </form>
+    <a href="index.html">Back to LEDGA</a>
+  </main>
+  <script type="module" src="js/admin/login.js"></script>
+</body>
+</html>
